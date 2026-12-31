@@ -1,0 +1,5 @@
+{ "name": "Clap", "icon": "minecraft:bell", "loop": true, "length": 10,
+  "tracks": {
+    "rightArm": { "pitch": [[0,-75]], "yaw": [[0,-15],[5,-40],[10,-15]], "roll": [[0,0]] },
+    "leftArm":  { "pitch": [[0,-75]], "yaw": [[0,15],[5,40],[10,15]], "roll": [[0,0]] }
+  } }

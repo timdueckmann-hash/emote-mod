@@ -1,0 +1,9 @@
+{ "name": "Sit", "icon": "minecraft:oak_stairs", "loop": true, "length": 100,
+  "tracks": {
+    "root":     { "y": [[0,-10]] },
+    "rightLeg": { "pitch": [[0,-85]], "yaw": [[0,12]] },
+    "leftLeg":  { "pitch": [[0,-85]], "yaw": [[0,-12]] },
+    "rightArm": { "pitch": [[0,-25]] },
+    "leftArm":  { "pitch": [[0,-25]] },
+    "torso":    { "pitch": [[0,0],[50,3],[100,0]] }
+  } }

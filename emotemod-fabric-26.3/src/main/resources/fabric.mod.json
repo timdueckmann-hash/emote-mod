@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "emotemod",
+  "version": "${version}",
+  "name": "Emote Mod",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.emotemod.EmoteMod"],
+    "client": ["de.emotemod.client.EmoteClient"]
+  },
+  "mixins": [{ "config": "emotemod.client.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
